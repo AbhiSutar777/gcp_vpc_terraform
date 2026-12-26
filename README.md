@@ -10,6 +10,8 @@ The project focuses on understanding GCP networking concepts and implementing in
 
 ## Architecture
 
+![alt text](Gemini_Generated_Image_06bfbd083823db34.png)
+
 The infrastructure consists of:
 
 - Custom VPC Network
